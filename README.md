@@ -68,18 +68,26 @@ Plataforma desenvolvida para gestão e acompanhamento de processos operacionais,
   </div>
 
 ###
+
+
 ## 📚 Atualmente Estudando
 <div>
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
           
 </div>
+
 ###
+
 ## Contato:
+
 <div>
   💼 LinkedIn: https://www.linkedin.com/in/mateus-andrade-965008213/
+  
   📧 Email: mateusandrade092@email.com
+  
   📱 WhatsApp: +55 (81) 98702-3151
+  
 </div>
             
           
