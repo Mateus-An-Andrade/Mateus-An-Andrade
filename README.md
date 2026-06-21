@@ -87,7 +87,6 @@ Plataforma desenvolvida para gestão e acompanhamento de processos operacionais,
   📧 Email: mateusandrade092@email.com
   
   📱 WhatsApp: +55 (81) 98702-3151
-  
 </div>
             
           
