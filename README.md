@@ -42,7 +42,7 @@ Plataforma desenvolvida para gestão e acompanhamento de processos operacionais,
   
 ##  Tecnologias
   ### Linguagens
-  <div>
+  <div align="center">
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />     
@@ -50,19 +50,19 @@ Plataforma desenvolvida para gestão e acompanhamento de processos operacionais,
   
   ### Frameworks
   
-  <div>
+  <div align="center">
      <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" />
      <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" />        
   </div>
 
   ### Banco de Dados
-  <div>
+  <div align="center">
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />   
   </div>
 
   ### Ferramentas
-  <div>
+  <div align="center">
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />     
   </div>
@@ -71,7 +71,7 @@ Plataforma desenvolvida para gestão e acompanhamento de processos operacionais,
 
 
 ## 📚 Atualmente Estudando
-<div>
+<div align="center">
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
           
